@@ -1,5 +1,5 @@
 # URL
-https://adventofcode.com/2026/day/1/answer
+https://adventofcode.com/2026/day/1
 
 # Description
 Description not found.
