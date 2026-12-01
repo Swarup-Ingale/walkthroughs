@@ -1,5 +1,5 @@
 # URL
-https://adventofcode.com/2026/day/1#part2
+https://adventofcode.com/2026/day/1
 
 # Description
 --- Day 1: Dusty Shed ---
@@ -61,9 +61,9 @@ import math
 with open("input01", "r") as f:
 	ids = [int(line.strip()) for line in f if line.strip()]
 
-bottom_three = [id_num for id_num, _ in Counter(ids).most_common()[-3:]]
-print("Bottom 3 IDs:", bottom_three)
-print("Product:", math.prod(bottom_three))
+top_three = [id_num for id_num, _ in Counter(ids).most_common(3)]
+print("Top 3 IDs:", top_three)
+print("Product:", math.prod(top_three))
 ```
 - The JavaScript version is as follows:
 ```javascript
@@ -79,14 +79,14 @@ for (const id of ids) {
 	counts.set(id, (counts.get(id) || 0) + 1);
 }
 
-const bottomThree = [...counts.entries()]
-	.sort((a, b) => a[1] - b[1])
+const topThree = [...counts.entries()]
+	.sort((a, b) => b[1] - a[1])
 	.slice(0, 3)
 	.map(([id]) => id);
 
-const product = bottomThree.reduce((acc, id) => acc * id, 1);
+const product = topThree.reduce((acc, id) => acc * id, 1);
 
-console.log("Bottom 3 IDs:", bottomThree);
-console.log("Product:", product);
+console.log("Top 3 IDs:", topThree);
+console.log("product:", product);
 ```
 - This Solves The Part 01 of this challenge.
