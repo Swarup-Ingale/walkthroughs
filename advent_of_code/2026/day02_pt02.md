@@ -1,5 +1,5 @@
 # URL
-https://adventofcode.com/2026/day/2#part2#part2
+https://adventofcode.com/2026/day/2#part2
 
 # Description
 --- Part Two ---
